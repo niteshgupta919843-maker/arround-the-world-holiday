@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Around The World Holiday – Explore Beyond Horizons</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Dancing+Script:wght@700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <div class="nav-logo">
+                <div class="logo-icon"><i class="fas fa-globe-americas"></i></div>
+                <div class="logo-text">
+                    <span class="logo-top">Around The World</span>
+                    <span class="logo-bot">Holiday</span>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero" class="active">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#cruise">Cruise</a></li>
+                <li><a href="#experiences">Experiences</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <a href="#booking" class="btn-book">Book Now <i class="fas fa-arrow-right"></i></a>
+                <button class="nav-hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="mobile-close" id="mobileClose"><i class="fas fa-times"></i></button>
+        <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#packages">Packages</a></li>
+            <li><a href="#cruise">Cruise</a></li>
+            <li><a href="#experiences">Experiences</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#booking" class="btn-book" style="margin-top:2rem">Book Now <i class="fas fa-arrow-right"></i></a>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-ocean"></div>
+            <div class="floating-bird b1"><i class="fas fa-dove"></i></div>
+            <div class="floating-bird b2"><i class="fas fa-dove"></i></div>
+            <div class="floating-bird b3"><i class="fas fa-dove"></i></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-left reveal">
+                <p class="hero-subtitle"><span class="subtitle-line"></span> LET'S EXPLORE THE WORLD TOGETHER <span class="subtitle-wave">〜〜</span></p>
+                <h1 class="hero-heading">
+                    Explore The World<br>
+                    Beyond <span class="script-word">Horizons</span>
+                </h1>
+                <p class="hero-desc">Luxury vacations, breathtaking destinations and<br>unforgettable experiences around the globe.</p>
+                <div class="hero-btns">
+                    <a href="#destinations" class="btn-primary"><i class="fas fa-compass"></i> Explore Destinations</a>
+                    <a href="#" class="btn-secondary"><i class="fas fa-play"></i> Watch Video</a>
+                </div>
+            </div>
+            <div class="hero-right reveal">
+                <div class="hero-image-wrap">
+                    <div class="hero-img-bg"></div>
+                    <div class="hero-img-overlay"></div>
+                    <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=900&q=80" alt="Tropical Island" class="hero-img" onerror="this.src='https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900&q=80'">
+                    <div class="hero-stats-card glass-card">
+                        <div class="stat-item">
+                            <i class="fas fa-globe"></i>
+                            <div><strong>100+</strong><span>Destinations</span></div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-headset"></i>
+                            <div><strong>24/7</strong><span>Support</span></div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-tag"></i>
+                            <div><strong>Best Price</strong><span>Guarantee</span></div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-lock"></i>
+                            <div><strong>Secure</strong><span>Booking</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BOOKING SEARCH CARD -->
+        <div class="booking-card glass-card reveal" id="booking">
+            <div class="booking-tabs">
+               <button class="tab-btn active" data-tab="bus">
+  <i class="fa-solid fa-bus"></i> Bus
+</button>
+<button class="tab-btn" data-tab="taxi">
+  <i class="fa-solid fa-taxi"></i> Taxi
+</button>
+                <button class="tab-btn" data-tab="hotels"><i class="fas fa-hotel"></i> Hotels</button>
+                <button class="tab-btn" data-tab="packages"><i class="fas fa-suitcase"></i> Packages</button>
+                <button class="tab-btn" data-tab="cruise"><i class="fas fa-ship"></i> Cruise</button>
+            </div>
+
+            
+            <div class="booking-fields">
+                    <div class="field-group">
+        <label>From?</label>
+
+        <div class="field-input">
+            <input type="text" placeholder="Your location">
+            <i class="fas fa-location-dot"></i>
+        </div>
+    </div>
+                <div class="field-group">
+                    <label>Where to?</label>
+                    <div class="field-input"><input type="text" placeholder="Search destinations"><i class="fas fa-map-marker-alt"></i></div>
+                </div>
+                <div class="field-divider"></div>
+                <div class="field-group">
+                    <label>Check In</label>
+                    <div class="field-input"><input type="date" placeholder="Select date"><i class="fas fa-calendar"></i></div>
+                </div>
+                <div class="field-divider"></div>
+                <div class="field-group">
+                    <label>Check Out</label>
+                    <div class="field-input"><input type="date" placeholder="Select date"><i class="fas fa-calendar"></i></div>
+                </div>
+                <div class="field-divider"></div>
+                <div class="field-group">
+                    <label>Travelers</label>
+                    <div class="field-input"><select><option>2 Adults, 0 Child</option><option>1 Adult, 0 Child</option><option>2 Adults, 1 Child</option><option>2 Adults, 2 Children</option></select><i class="fas fa-chevron-down"></i></div>
+                </div>
+                <button class="btn-search"><i class="fas fa-search"></i> Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- POPULAR DESTINATIONS -->
+    <section class="destinations section" id="destinations">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">POPULAR DESTINATIONS <span class="label-wave">〜〜</span></div>
+                <h2 class="section-title">Handpicked Places<br>Just For You</h2>
+                <a href="#" class="view-all">View All Destinations <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="dest-grid">
+                <div class="dest-card reveal" style="--delay:0.1s">
+                    <div class="dest-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=600&q=80" alt="Maldives" onerror="this.src='https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80'">
+                        <div class="dest-overlay"></div>
+                        <div class="dest-pin"><i class="fas fa-map-marker-alt"></i></div>
+                    </div>
+                    <div class="dest-info">
+                        <h3>Maldives</h3>
+                        <p>Indian Ocean</p>
+                        <span class="dest-price">From $899</span>
+                    </div>
+                </div>
+                <div class="dest-card reveal" style="--delay:0.2s">
+                    <div class="dest-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=600&q=80" alt="Santorini" onerror="this.src='https://images.unsplash.com/photo-1555993539-1732b0258235?w=600&q=80'">
+                        <div class="dest-overlay"></div>
+                        <div class="dest-pin"><i class="fas fa-map-marker-alt"></i></div>
+                    </div>
+                    <div class="dest-info">
+                        <h3>Santorini</h3>
+                        <p>Greece</p>
+                        <span class="dest-price">From $1199</span>
+                    </div>
+                </div>
+                <div class="dest-card reveal" style="--delay:0.3s">
+                    <div class="dest-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&q=80" alt="Bali" onerror="this.src='https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=600&q=80'">
+                        <div class="dest-overlay"></div>
+                        <div class="dest-pin"><i class="fas fa-map-marker-alt"></i></div>
+                    </div>
+                    <div class="dest-info">
+                        <h3>Bali</h3>
+                        <p>Indonesia</p>
+                        <span class="dest-price">From $699</span>
+                    </div>
+                </div>
+                <div class="dest-card reveal" style="--delay:0.4s">
+                    <div class="dest-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80" alt="Dubai" onerror="this.src='https://images.unsplash.com/photo-1549880338-65ddcdfd017b?w=600&q=80'">
+                        <div class="dest-overlay"></div>
+                        <div class="dest-pin"><i class="fas fa-map-marker-alt"></i></div>
+                    </div>
+                    <div class="dest-info">
+                        <h3>Dubai</h3>
+                        <p>UAE</p>
+                        <span class="dest-price">From $799</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOLIDAY PACKAGES -->
+    <section class="packages section" id="packages">
+        <div class="container">
+            <div class="packages-header">
+                <div>
+                    <div class="section-label">TOP HOLIDAY PACKAGES</div>
+                    <h2 class="section-title">Unforgettable<br>Journeys</h2>
+                    <div class="plane-deco"><i class="fas fa-paper-plane"></i></div>
+                </div>
+            </div>
+            <div class="pkg-grid">
+                <div class="pkg-card reveal" style="--delay:0.1s">
+                    <div class="pkg-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=700&q=80" alt="Maldives Escape" onerror="this.src='https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=700&q=80'">
+                        <div class="pkg-overlay"></div>
+                    </div>
+                    <div class="pkg-body">
+                        <h3>Maldives Escape</h3>
+                        <p class="pkg-duration"><i class="fas fa-clock"></i> 5 Days / 4 Nights</p>
+                        <div class="pkg-footer">
+                            <div class="pkg-price"><span>$899</span> /Person</div>
+                            <button class="pkg-btn"><i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="pkg-card reveal" style="--delay:0.2s">
+                    <div class="pkg-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=700&q=80" alt="Europe Discovery" onerror="this.src='https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=700&q=80'">
+                        <div class="pkg-overlay"></div>
+                    </div>
+                    <div class="pkg-body">
+                        <h3>Europe Discovery</h3>
+                        <p class="pkg-duration"><i class="fas fa-clock"></i> 7 Days / 6 Nights</p>
+                        <div class="pkg-footer">
+                            <div class="pkg-price"><span>$1299</span> /Person</div>
+                            <button class="pkg-btn"><i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="pkg-card reveal" style="--delay:0.3s">
+                    <div class="pkg-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=700&q=80" alt="Bali Paradise" onerror="this.src='https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=700&q=80'">
+                        <div class="pkg-overlay"></div>
+                    </div>
+                    <div class="pkg-body">
+                        <h3>Bali Paradise</h3>
+                        <p class="pkg-duration"><i class="fas fa-clock"></i> 6 Days / 5 Nights</p>
+                        <div class="pkg-footer">
+                            <div class="pkg-price"><span>$1099</span> /Person</div>
+                            <button class="pkg-btn"><i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="pkg-card reveal" style="--delay:0.4s">
+                    <div class="pkg-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=700&q=80" alt="Dubai Luxury" onerror="this.src='https://images.unsplash.com/photo-1549880338-65ddcdfd017b?w=700&q=80'">
+                        <div class="pkg-overlay"></div>
+                    </div>
+                    <div class="pkg-body">
+                        <h3>Dubai Luxury</h3>
+                        <p class="pkg-duration"><i class="fas fa-clock"></i> 4 Days / 4 Nights</p>
+                        <div class="pkg-footer">
+                            <div class="pkg-price"><span>$1199</span> /Person</div>
+                            <button class="pkg-btn"><i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="why section" id="about">
+        <div class="container">
+            <div class="why-inner glass-card reveal">
+                <div class="why-left">
+                    <div class="section-label">WHY CHOOSE US</div>
+                    <h2 class="section-title">Why Choose<br>Around The World?</h2>
+                    <div class="wave-deco">〜〜〜</div>
+                </div>
+                <div class="why-features">
+                    <div class="feature-item reveal" style="--delay:0.1s">
+                        <div class="feature-icon"><i class="fas fa-user-tie"></i></div>
+                        <div><strong>Expert Guides</strong><span>Local Knowledge</span></div>
+                    </div>
+                    <div class="feature-item reveal" style="--delay:0.2s">
+                        <div class="feature-icon"><i class="fas fa-tag"></i></div>
+                        <div><strong>Best Price</strong><span>Guarantee</span></div>
+                    </div>
+                    <div class="feature-item reveal" style="--delay:0.3s">
+                        <div class="feature-icon"><i class="fas fa-hotel"></i></div>
+                        <div><strong>Handpicked</strong><span>Hotels</span></div>
+                    </div>
+                    <div class="feature-item reveal" style="--delay:0.4s">
+                        <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                        <div><strong>24/7 Customer</strong><span>Support</span></div>
+                    </div>
+                    <div class="feature-item reveal" style="--delay:0.5s">
+                        <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                        <div><strong>Secure &amp; Easy</strong><span>Booking</span></div>
+                    </div>
+                </div>
+                <div class="why-img-col">
+                    <img src="https://images.unsplash.com/photo-1583212292454-1fe6229603b7?w=600&q=80" alt="Sea turtle" class="why-img" onerror="this.src='https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=600&q=80'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials section" id="experiences">
+        <div class="container">
+            <div class="section-label">TRAVELERS LOVE US</div>
+            <h2 class="section-title">What Our Happy<br>Travelers Say</h2>
+            <div class="testi-layout">
+                <div class="testi-card glass-card reveal">
+                    <div class="testi-quote"><i class="fas fa-quote-left"></i></div>
+                    <div class="testi-reviewer">
+                        <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=120&q=80" alt="Priya Sharma" onerror="this.src='https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=120&q=80'">
+                    </div>
+                    <p class="testi-text">"The trip was absolutely amazing! Everything was perfectly planned. Can't wait for my next adventure with Around The World Holiday."</p>
+                    <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></div>
+                    <p class="testi-name">– Priya Sharma</p>
+                </div>
+                <div class="testi-gallery reveal">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=400&q=80" alt="Travel" onerror="this.src='https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400&q=80'">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&q=80" alt="Travel" onerror="this.src='https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&q=80'">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1530521954074-e64f6810b32d?w=400&q=80" alt="Travel" onerror="this.src='https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400&q=80'">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?w=400&q=80" alt="Travel" onerror="this.src='https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&q=80'">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER CTA -->
+    <section class="newsletter" id="contact">
+        <div class="wave-top">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,60 C360,120 1080,0 1440,60 L1440,0 L0,0 Z" fill="white"/>
+            </svg>
+        </div>
+        <div class="newsletter-content reveal">
+            <div class="newsletter-text">
+                <h2>Ready To Explore<br>The World?</h2>
+                <p>Let's make your dream vacation a reality.</p>
+            </div>
+            <div class="newsletter-form">
+                <div class="email-field">
+                    <input type="email" placeholder="Enter your email address">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <button class="btn-newsletter">Get Travel Deals <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+        <div class="wave-bottom">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,60 C360,0 1080,120 1440,60 L1440,120 L0,120 Z" fill="#0a1628"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="nav-logo">
+                        <div class="logo-icon"><i class="fas fa-globe-americas"></i></div>
+                        <div class="logo-text">
+                            <span class="logo-top">Around The World</span>
+                            <span class="logo-bot">Holiday</span>
+                        </div>
+                    </div>
+                    <p>Your trusted partner for luxury travel and unforgettable adventures around the globe.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#packages">Packages</a></li>
+                        <li><a href="#cruise">Cruise</a></li>
+                        <li><a href="#experiences">Experiences</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Top Destinations</h4>
+                    <ul>
+                        <li><a href="#">Maldives</a></li>
+                        <li><a href="#">Bali</a></li>
+                        <li><a href="#">Dubai</a></li>
+                        <li><a href="#">Europe</a></li>
+                        <li><a href="#">Thailand</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Stay Connected</h4>
+                    <p>Subscribe to get exciting travel deals and new destination updates.</p>
+                    <div class="footer-email">
+                        <input type="email" placeholder="Enter your email">
+                        <button><i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Around The World Holiday. All rights reserved.</p>
+                <p>Crafted with <i class="fas fa-heart" style="color:#e74c3c"></i> for travelers worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
